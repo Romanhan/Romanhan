@@ -1,10 +1,4 @@
-Hi! My name is Roman
-=============================================================================================================================
-
-Java Developer
---------------
-
-I began my programming journey with Java and later honed my skills with Java 25. Currently, I'm immersed in learning the Spring framework as I strive to become a proficient developer. My passion for coding drives me to continually expand my knowledge and expertise.
+Linux and PC enthusiast. I set things up, tweak them and build my own tools, with AI help.
 
 *   🌍  I'm based in Estonia
 
